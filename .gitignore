@@ -1,0 +1,41 @@
+# System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code
+.claude/
+*.pyw
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Local dev
+whisper-server.py
+spend-notify.py
+
+# --- bulk-push safety additions ---
+node_modules/
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+.env
+.env.*
+!.env.example
+*.log
+dist/
+build/
+.next/
+.cache/
+.DS_Store
+Thumbs.db
+*.exe
+*.zip
+*.msi
+*.dmg
+coverage/
+.pytest_cache/
